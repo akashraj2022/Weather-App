@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} 
+
+
+ body {
+  background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXN6dDdkMWNlNmF5NzIwbHdlN2R3YXgxcnNxNjU3bnVxdnFiZmsxdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/tnPxFTth7qoDiw1rnm/giphy.gif");
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: 'Poppins', sans-serif;
+
+} 
+
+#navbar {
+  width: 100%;
+  padding: 20px 0;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  top: 0;
+}
+
+#navbar-brand {
+  margin: auto;
+  font-size: 3.1rem;
+  color: #ffffff;
+  text-shadow: 0 0 10px #00ffe5, 0 0 20px #00ffe5;
+  font-weight: 900;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+} 
+
+.navbar-brand:hover {
+  color: #00ffe5;
+  text-shadow: 0 0 15px #00ffe5, 0 0 25px #00ffe5;
+  transform: scale(1.05);
+}
+
+.text-glow {
+  color: #ffffff;
+  text-shadow: 0 0 8px #00ffe5, 0 0 16px #00ffe5;
+}
+
+.temp-box {
+  background: rgba(0, 123, 255, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 0 12px rgba(0, 123, 255, 0.3);
+  transition: transform 0.4s ease;
+}
+
+.temp-box:hover {
+  transform: scale(1.05);
+}
+
+
+.weather-fade {
+  animation: fadeInUp 1.2s ease forwards;
+}
+
+.fade-in-date {
+  animation: fadeIn 2s ease-in-out forwards;
+  color: #00ffd5;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
